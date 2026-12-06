@@ -6,7 +6,7 @@ Java와 Spring을 중심으로 백엔드 개발을 공부하고 있습니다.
 
 ## Education
 
-- 삼성 청년 SW·AI 아카데미 (SSAFY) 16기
+- 삼성 청년 SW·AI 아카데미 (SSAFY) 16기 교육 중
 
 ## Tech Stack
 
